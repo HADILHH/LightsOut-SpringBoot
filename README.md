@@ -22,4 +22,4 @@ A professional logic puzzle game developed with **Spring Boot 3** and **Java 17*
 4. Access the Database Console at `http://localhost:8081/h2-console` (JDBC URL: `jdbc:h2:mem:testdb`).
 
 ---
-Developed by **HDL Studio** © 2026
+Developed © 2026
