@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - Lights Out</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background: #121212; 
+            color: white; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            margin: 0; 
+        }
+        .login-card { 
+            background: #1e1e1e; 
+            padding: 40px; 
+            border-radius: 15px; 
+            box-shadow: 0 8px 30px rgba(0,0,0,0.5); 
+            width: 320px; 
+            text-align: center;
+            border: 1px solid #333;
+        }
+        h2 { 
+            color: #f1c40f; 
+            margin-bottom: 25px;
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+        input { 
+            width: 90%; 
+            padding: 12px; 
+            margin: 10px 0; 
+            border-radius: 8px; 
+            border: 1px solid #444; 
+            background: #2c2c2c;
+            color: white;
+            outline: none;
+        }
+        input:focus {
+            border-color: #f1c40f;
+        }
+        button { 
+            width: 100%; 
+            padding: 12px; 
+            background: #f1c40f; 
+            border: none; 
+            border-radius: 8px; 
+            cursor: pointer; 
+            font-weight: bold; 
+            font-size: 16px;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+        button:hover { 
+            background: #d4ac0d;
+            transform: translateY(-2px);
+        }
+        .footer-text {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-card">
+        <h2>GAME LOGIN</h2>
+        <form th:action="@{/login}" method="post">
+            <input type="text" name="username" placeholder="Username" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <button type="submit">ENTER GAME</button>
+        </form>
+        <div class="footer-text">
+            Master your logic. Turn off the lights.
+        </div>
+    </div>
+</body>
+</html>
